@@ -403,6 +403,14 @@
     "url": "https://aihuntlist.com/"
   },
   {
+    "category": "AI Tools",
+    "description": "Scores gifts against maker terms for subscriptions, silent renewals, and brick risk. Free in the browser with no sign-up or sponsored slots.",
+    "featured": false,
+    "name": "AI Gift Radar",
+    "pricing": "Free",
+    "url": "https://aigiftradar.com/"
+  },
+  {
     "category": "Writing Tools",
     "description": "Count words, compare text revisions, clean pasted text, and convert Unicode, Morse and binary in the browser without an account.",
     "featured": false,
